@@ -1,12 +1,13 @@
 
 # Confidential API credentials
 .env
-
+.env.*
+!.env.example
 
 # Confidential company instructions
 knobbi-pipeline.md
 
-# Confidential extracted datasets
+# Confidential company datasets
 data/
 
 # Python virtual environment
