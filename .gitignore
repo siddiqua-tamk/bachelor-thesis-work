@@ -1,0 +1,34 @@
+
+# Confidential API credentials
+.env
+
+
+# Confidential company instructions
+knobbi-pipeline.md
+
+# Confidential extracted datasets
+data/
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary files
+*.tmp
+
+# Log files
+logs/
+*.log
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# macOS system files
+.DS_Store
