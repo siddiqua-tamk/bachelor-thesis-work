@@ -33,3 +33,6 @@ logs/
 
 # macOS system files
 .DS_Store
+
+# Jupyter autosave copies
+.ipynb_checkpoints/
